@@ -1,0 +1,95 @@
+/* 몰래 산책 / こっそりおさんぽ — 약관 · 정책 사이트 공용 스타일 (외부 글꼴 · 스크립트 없음) */
+:root {
+  --bg: #fff8ef;
+  --ink: #4a3428;
+  --soft: #806554;
+  --accent: #c85f22;
+  --line: #ecdccb;
+  --card: #ffffff;
+  --head: #f6eadc;
+  --mark: #ffe58a;
+  --mark-ink: #4a3428;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #2a211c;
+    --ink: #f3e6da;
+    --soft: #c9b2a1;
+    --accent: #ffa45e;
+    --line: #4a3c33;
+    --card: #332822;
+    --head: #3d3029;
+    --mark: #7a5c00;
+    --mark-ink: #fff3c4;
+  }
+}
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; text-size-adjust: 100%; }
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--ink);
+  font-family: system-ui, -apple-system, "Apple SD Gothic Neo", "Malgun Gothic", "Hiragino Sans", "Hiragino Kaku Gothic ProN", "Yu Gothic", "Meiryo", "Noto Sans CJK KR", "Noto Sans CJK JP", sans-serif;
+  font-size: 17px;
+  line-height: 1.75;
+  word-break: keep-all;
+  overflow-wrap: anywhere;
+}
+:lang(ja) body, body:lang(ja) { word-break: normal; line-break: strict; }
+main { max-width: 720px; margin: 0 auto; padding: 20px 16px 72px; }
+
+.topbar {
+  display: flex; flex-wrap: wrap; gap: 8px 16px; align-items: center; justify-content: space-between;
+  font-size: 0.95rem; padding-bottom: 12px; border-bottom: 1px solid var(--line); margin-bottom: 8px;
+}
+.topbar .home { color: var(--soft); text-decoration: none; }
+.lang { display: flex; gap: 6px; }
+.lang a, .lang span {
+  display: inline-block; padding: 4px 12px; border-radius: 999px; border: 1px solid var(--line);
+  text-decoration: none; color: var(--ink); background: var(--card); min-height: 32px;
+}
+.lang span[aria-current] { background: var(--accent); border-color: var(--accent); color: var(--bg); font-weight: 700; }
+
+h1 { color: var(--accent); font-size: 1.55rem; line-height: 1.35; margin: 20px 0 4px; }
+h2 { font-size: 1.2rem; line-height: 1.4; margin: 2.2rem 0 0.6rem; padding-top: 0.4rem; border-top: 1px solid var(--line); }
+h3 { font-size: 1.05rem; margin: 1.6rem 0 0.4rem; }
+p, ul, ol { margin: 0.6rem 0; }
+ul, ol { padding-left: 1.4em; }
+li { margin: 0.25rem 0; }
+a { color: var(--accent); overflow-wrap: anywhere; }
+b, strong { font-weight: 700; }
+
+.date { color: var(--soft); margin: 0 0 0.8rem; font-size: 0.95rem; }
+.note { color: var(--soft); font-size: 0.95rem; }
+.box {
+  background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 12px 16px; margin: 1rem 0;
+}
+.box p:first-child, .box ul:first-child { margin-top: 0; }
+.box p:last-child, .box ul:last-child { margin-bottom: 0; }
+
+nav.toc { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 10px 16px; margin: 1rem 0 1.4rem; }
+nav.toc strong { display: block; margin-bottom: 4px; }
+nav.toc ol, nav.toc ul { margin: 0; padding-left: 1.2em; }
+nav.toc li { margin: 2px 0; }
+nav.toc a { text-decoration: none; }
+
+.table { overflow-x: auto; -webkit-overflow-scrolling: touch; margin: 0.8rem 0; border-radius: 8px; }
+table { border-collapse: collapse; width: 100%; min-width: 480px; background: var(--card); font-size: 0.95rem; line-height: 1.6; }
+.table.narrow table { min-width: 0; }
+th, td { border: 1px solid var(--line); padding: 8px 10px; text-align: left; vertical-align: top; }
+th { background: var(--head); white-space: nowrap; }
+td.num, th.num { text-align: right; white-space: nowrap; font-variant-numeric: tabular-nums; }
+
+mark { background: var(--mark); color: var(--mark-ink); padding: 0 3px; border-radius: 3px; }
+
+.cards { list-style: none; padding: 0; display: grid; gap: 10px; }
+.cards li { margin: 0; }
+.cards a {
+  display: block; background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 12px 16px;
+  text-decoration: none; color: var(--ink);
+}
+.cards a span { display: block; color: var(--soft); font-size: 0.9rem; }
+.cards a b { color: var(--accent); }
+
+footer { margin-top: 3rem; padding-top: 1rem; border-top: 1px solid var(--line); color: var(--soft); font-size: 0.9rem; }
+footer a { color: var(--soft); }
