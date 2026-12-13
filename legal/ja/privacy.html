@@ -25,7 +25,7 @@
   <li><a href="#p1">取り扱う情報</a></li>
   <li><a href="#p2">利用目的</a></li>
   <li><a href="#p3">インターネット接続の確認</a></li>
-  <li><a href="#p4">情報を取り扱う外部サービス(取扱いの委託)</a></li>
+  <li><a href="#p4">情報を取り扱う外部サービス(取扱いの委託)</a> ・ <a href="#gaibu">外部送信について</a></li>
   <li><a href="#delete">保存期間と削除(アカウント削除・データ削除のご依頼)</a></li>
   <li><a href="#p6">写真の保存</a></li>
   <li><a href="#p7">通知</a></li>
@@ -91,6 +91,20 @@
   <li>上記の目的以外で、情報を第三者に販売・提供することはありません。</li>
 </ul>
 
+<h3 id="gaibu">電気通信事業法に基づく外部送信について</h3>
+<p>本ゲームでは、以下のモジュール(SDK)などにより、利用者の端末から外部の事業者に情報が送信されます。</p>
+<div class="table"><table>
+<tr><th>送信先(モジュール)</th><th>送信される情報</th><th>利用目的</th></tr>
+<tr><td>Google LLC(Google AdMob)</td><td>広告 ID(iPhone はトラッキングを許可した場合のみ IDFA)、IP アドレス(おおよその位置情報)、アプリの利用履歴、端末・OS の種類、エラー・診断情報</td><td>リワード広告の表示と効果測定<br><a href="https://policies.google.com/technologies/ads?hl=ja">Google の広告に関するポリシー</a></td></tr>
+<tr><td>Google LLC(Firebase Analytics)</td><td>おさんぽの開始・成功・失敗などの匿名の利用統計、購入した商品・金額、端末・OS の種類、アプリのバージョン、国、インストールごとのランダムな番号</td><td>ゲームの改善<br><a href="https://firebase.google.com/support/privacy">Firebase のプライバシーとセキュリティ</a></td></tr>
+<tr><td>Google LLC(Firebase Crashlytics)</td><td>エラー(クラッシュ)の内容、端末・OS の種類、アプリのバージョン、インストールごとのランダムな番号</td><td>不具合の修正<br><a href="https://firebase.google.com/support/privacy">Firebase のプライバシーとセキュリティ</a></td></tr>
+<tr><td>Google LLC(Firebase Cloud Messaging)</td><td>プッシュ通知トークン、アプリのバージョン、端末・OS の種類</td><td>イベントのお知らせのプッシュ通知(オンにした利用者のみ)<br><a href="https://firebase.google.com/support/privacy">Firebase のプライバシーとセキュリティ</a></td></tr>
+<tr><td>Google LLC(Google Play ゲーム・Google Play 決済)</td><td>Play ゲーム プレイヤー ID、購入情報</td><td>ログイン(データの引き継ぎ)、有料商品の決済<br><a href="https://policies.google.com/privacy?hl=ja">Google プライバシーポリシー</a></td></tr>
+<tr><td>Apple Inc.(Apple でサインイン・App Store 決済、iPhone)</td><td>Apple ユーザー識別子、メールアドレス(非公開の場合は転送用アドレス)、購入情報</td><td>ログイン(データの引き継ぎ)、有料商品の決済<br><a href="https://www.apple.com/jp/legal/privacy/">Apple プライバシーポリシー</a></td></tr>
+<tr><td>Unity Technologies(Unity IAP・Unity Gaming Services)</td><td>インストールごとのランダムな番号、端末・OS の種類、SDK の動作状況(診断情報)</td><td>アプリ内課金の処理、SDK の動作確認<br><a href="https://unity.com/legal/privacy-policy">Unity プライバシーポリシー</a></td></tr>
+<tr><td>Google LLC(接続確認 clients3.google.com)</td><td>内容を含まないリクエスト(IP アドレス、アクセス日時)</td><td>インターネット接続の確認(第3項)</td></tr>
+</table></div>
+
 <h2 id="delete">5. 保存期間と削除(アカウント削除・データ削除のご依頼)</h2>
 <ul>
   <li>ゲームデータ・会員番号・プレイヤー ID・Apple ユーザー識別子・Apple アカウントのメールアドレス・引き継ぎコード・ランキングは、<b>利用者がアカウントを削除するまで</b>保存し、<b>アカウント削除後は遅滞なく削除します。</b></li>
@@ -145,6 +159,7 @@
   <li>サーバーとの通信は、すべて暗号化(HTTPS)されています。</li>
   <li>データベースに書き込めるのはゲームサーバーのみで、ゲームアプリはランキング・お知らせなどの公開情報のみを読み取ることができます。</li>
   <li>サーバーの秘密情報は Google Secret Manager にのみ保管し、ゲームアプリや公開リポジトリには含めません。</li>
+  <li>外的環境の把握: 当社は大韓民国の事業者で、ゲームデータは大韓民国(ソウル)のデータセンター(Google Cloud・Supabase)に保存し、エラー記録・匿名の利用統計・プッシュ通知トークンは米国など Google のデータセンター(Google Firebase)で取り扱われます。当社は、大韓民国および米国の個人情報の保護に関する制度を把握したうえで、安全管理のために必要かつ適切な措置を講じています。</li>
 </ul>
 
 <h2 id="p13">13. 本ポリシーの変更</h2>
