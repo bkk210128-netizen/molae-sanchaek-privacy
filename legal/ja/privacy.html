@@ -83,9 +83,11 @@
 <tr><td>Google(Google Play・Play ゲーム・AdMob)</td><td>決済、決済確認、ログイン、リワード広告、インターネット接続の確認</td><td>決済情報(Google が処理)、プレイヤー ID、広告 ID、おおよその位置情報、アプリの利用履歴、エラー・診断情報<br><a href="https://policies.google.com/privacy?hl=ja">Google プライバシーポリシー</a></td></tr>
 <tr><td>Apple(iPhone)</td><td>App Store での決済、Apple でサインイン</td><td>決済情報(Apple が処理)、Apple ユーザー識別子、Apple アカウントのメールアドレス(非公開の場合は転送用アドレス)<br><a href="https://www.apple.com/jp/legal/privacy/">Apple プライバシーポリシー</a></td></tr>
 <tr><td>Google LLC(Google Firebase)</td><td>エラー(クラッシュ)記録(Crashlytics)、匿名の利用統計(Analytics)、プッシュ通知(Cloud Messaging)</td><td>エラー記録、匿名の利用統計、インストールごとのランダムな番号、プッシュ通知トークン ・ 米国など Google のデータセンター<br><a href="https://firebase.google.com/support/privacy">Firebase のプライバシーとセキュリティ</a></td></tr>
+<tr><td>Unity Technologies(Unity IAP)</td><td>アプリ内課金の処理(取引の重複防止)、売上の集計</td><td>購入・取引の情報、端末・アプリの識別子、端末・技術情報、おおよその位置(国) ・ Unity Technologies(米国)<br><a href="https://unity.com/legal/privacy-policy">Unity プライバシーポリシー</a></td></tr>
 </table></div>
 <ul>
   <li><b>Google Firebase(外国にある第三者への提供)</b>: エラー記録・匿名の利用統計・プッシュ通知トークンは、アプリの利用中にネットワーク経由で Google LLC(米国、お問い合わせ先: <a href="https://support.google.com/policies?hl=ja">support.google.com/policies</a>)に送信されます。目的: 不具合の修正・ゲームの改善・プッシュ通知。保存期間: エラー記録は90日、利用統計は最大14か月(Google Analytics の保存期間設定)を過ぎると削除されます。</li>
+  <li><b>Unity Technologies(外国にある第三者への提供)</b>: 有料商品の購入手続きの際に、購入・取引の情報、端末・アプリの識別子、端末・技術情報、おおよその位置(国)がネットワーク経由で Unity Technologies(米国、お問い合わせ先: <a href="https://unity.com/legal/privacy-policy">Unity プライバシーポリシー</a>)に送信されます。目的: アプリ内課金の処理(取引の重複防止)・売上の集計。保存期間: Unity の保存方針に従います。</li>
   <li>Supabase と Google Cloud は米国の事業者ですが、データはソウルリージョンに保存されます。各社の運用・セキュリティ担当者が海外からアクセスする場合があるため、国外への移転に該当することがあります(移転先の国: 米国、移転の方法: ネットワーク経由の送信、目的・項目・期間は上の表および第5項と同じです)。</li>
   <li>保存のタイミング: ゲームデータが変更されたとき(最大30秒間隔)と、ゲームを終了(バックグラウンドに移動)したときに、インターネット経由で自動保存されます。</li>
   <li>上記の目的以外で、情報を第三者に販売・提供することはありません。</li>
@@ -101,7 +103,7 @@
 <tr><td>Google LLC(Firebase Cloud Messaging)</td><td>プッシュ通知トークン、アプリのバージョン、端末・OS の種類</td><td>イベントのお知らせのプッシュ通知(オンにした利用者のみ)<br><a href="https://firebase.google.com/support/privacy">Firebase のプライバシーとセキュリティ</a></td></tr>
 <tr><td>Google LLC(Google Play ゲーム・Google Play 決済)</td><td>Play ゲーム プレイヤー ID、購入情報</td><td>ログイン(データの引き継ぎ)、有料商品の決済<br><a href="https://policies.google.com/privacy?hl=ja">Google プライバシーポリシー</a></td></tr>
 <tr><td>Apple Inc.(Apple でサインイン・App Store 決済、iPhone)</td><td>Apple ユーザー識別子、メールアドレス(非公開の場合は転送用アドレス)、購入情報</td><td>ログイン(データの引き継ぎ)、有料商品の決済<br><a href="https://www.apple.com/jp/legal/privacy/">Apple プライバシーポリシー</a></td></tr>
-<tr><td>Unity Technologies(Unity IAP・Unity Gaming Services)</td><td>インストールごとのランダムな番号、端末・OS の種類、SDK の動作状況(診断情報)</td><td>アプリ内課金の処理、SDK の動作確認<br><a href="https://unity.com/legal/privacy-policy">Unity プライバシーポリシー</a></td></tr>
+<tr><td>Unity Technologies(Unity IAP・Unity Gaming Services)</td><td>購入・取引の情報、端末・アプリの識別子、端末・技術情報、おおよその位置(国)</td><td>アプリ内課金の処理(取引の重複防止)、売上の集計<br><a href="https://docs.unity.com/ja-jp/iap/privacy-and-consent/overview">Unity IAP のプライバシー</a></td></tr>
 <tr><td>Google LLC(接続確認 clients3.google.com)</td><td>内容を含まないリクエスト(IP アドレス、アクセス日時)</td><td>インターネット接続の確認(第3項)</td></tr>
 </table></div>
 
@@ -159,7 +161,7 @@
   <li>サーバーとの通信は、すべて暗号化(HTTPS)されています。</li>
   <li>データベースに書き込めるのはゲームサーバーのみで、ゲームアプリはランキング・お知らせなどの公開情報のみを読み取ることができます。</li>
   <li>サーバーの秘密情報は Google Secret Manager にのみ保管し、ゲームアプリや公開リポジトリには含めません。</li>
-  <li>外的環境の把握: 当社は大韓民国の事業者で、ゲームデータは大韓民国(ソウル)のデータセンター(Google Cloud・Supabase)に保存し、エラー記録・匿名の利用統計・プッシュ通知トークンは米国など Google のデータセンター(Google Firebase)で取り扱われます。当社は、大韓民国および米国の個人情報の保護に関する制度を把握したうえで、安全管理のために必要かつ適切な措置を講じています。</li>
+  <li>外的環境の把握: 当社は大韓民国の事業者で、ゲームデータは大韓民国(ソウル)のデータセンター(Google Cloud・Supabase)に保存し、エラー記録・匿名の利用統計・プッシュ通知トークンは米国など Google のデータセンター(Google Firebase)で取り扱われ、購入・取引の情報の一部は Unity Technologies(米国、Unity IAP)に送信されます。当社は、大韓民国および米国の個人情報の保護に関する制度を把握したうえで、安全管理のために必要かつ適切な措置を講じています。</li>
 </ul>
 
 <h2 id="p13">13. 本ポリシーの変更</h2>

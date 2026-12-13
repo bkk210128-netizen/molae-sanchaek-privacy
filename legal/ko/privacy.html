@@ -25,7 +25,7 @@
   <li><a href="#p1">처리하는 정보</a></li>
   <li><a href="#p2">쓰는 목적</a></li>
   <li><a href="#p3">인터넷 연결 확인</a></li>
-  <li><a href="#p4">정보를 처리하는 외부 서비스 (처리 위탁)</a></li>
+  <li><a href="#p4">정보를 처리하는 외부 서비스 (처리 위탁)</a> · <a href="#sdk">외부 모듈(SDK)</a></li>
   <li><a href="#delete">보관 기간과 지우기 (회원 탈퇴 · 데이터 삭제 요청)</a></li>
   <li><a href="#p6">사진 저장</a></li>
   <li><a href="#p7">알림</a></li>
@@ -83,13 +83,28 @@
 <tr><td>Google (Google Play · Play 게임즈 · AdMob)</td><td>결제, 결제 확인, 로그인, 보상형 광고, 인터넷 연결 확인</td><td>결제 정보(Google이 처리), 플레이어 ID, 광고 ID, 대략적인 위치, 앱 사용 기록, 오류·진단 정보<br><a href="https://policies.google.com/privacy">Google 개인정보처리방침</a></td></tr>
 <tr><td>Apple (아이폰)</td><td>App Store 결제, Apple로 로그인</td><td>결제 정보(Apple이 처리), Apple 사용자 식별자, Apple 계정 이메일(가린 경우 대신 받는 주소)<br><a href="https://www.apple.com/kr/legal/privacy/">Apple 개인정보처리방침</a></td></tr>
 <tr><td>Google LLC (Google Firebase)</td><td>오류(충돌) 기록(Crashlytics), 익명 이용 통계(Analytics), 푸시 알림(Cloud Messaging)</td><td>오류 기록, 익명 이용 통계, 설치별 무작위 번호, 푸시 알림 토큰 · 미국 등 Google 데이터센터<br><a href="https://firebase.google.com/support/privacy">Firebase 개인정보 보호</a></td></tr>
+<tr><td>Unity Technologies (Unity IAP)</td><td>인앱 결제 처리(거래 중복 방지), 매출 집계</td><td>구매 · 거래 정보, 기기 · 앱 식별자, 기기 · 기술 정보, 대략적인 위치(국가) · Unity Technologies (미국)<br><a href="https://unity.com/legal/privacy-policy">Unity 개인정보처리방침</a></td></tr>
 </table></div>
 <ul>
   <li><b>Google Firebase (국외 이전)</b>: 오류 기록 · 익명 이용 통계 · 푸시 알림 토큰은 Google LLC(미국, 연락처: <a href="https://support.google.com/policies">support.google.com/policies</a>)로 앱을 쓰는 동안 네트워크를 통해 전송됩니다. 목적: 오류 고치기 · 게임 개선 · 푸시 알림. 보관 기간: 오류 기록 90일, 이용 통계 최대 14개월(Google Analytics 보관 기간 설정)이 지나면 지워집니다. 이전을 원하지 않으면 게임을 지우면 됩니다(게임을 쓰는 동안에는 이전을 멈출 수 없어요).</li>
+  <li><b>Unity Technologies (국외 이전)</b>: 유료 상품을 살 때 구매 · 거래 정보, 기기 · 앱 식별자, 기기 · 기술 정보, 대략적인 위치(국가)가 네트워크를 통해 Unity Technologies(미국, 연락처: <a href="https://unity.com/legal/privacy-policy">Unity 개인정보처리방침</a>)로 전송됩니다. 목적: 인앱 결제 처리(거래 중복 방지) · 매출 집계. 보관 기간: Unity 의 보관 정책에 따릅니다. 이전을 원하지 않으면 유료 상품을 사지 않으면 됩니다.</li>
   <li>Supabase 와 Google Cloud 는 미국 회사지만 데이터는 서울 지역에 저장됩니다. 회사의 운영 · 보안 담당자가 해외에서 접근할 수 있는 경우가 있어 국외 이전에 해당할 수 있습니다 (이전 국가: 미국, 이전 방법: 네트워크 전송, 목적 · 항목 · 기간은 위 표와 5번과 같음).</li>
   <li>저장 시점: 게임 기록이 바뀌었을 때(최대 30초 간격)와 게임을 내릴 때 인터넷으로 자동 저장됩니다.</li>
   <li>위 목적 말고 다른 곳에 정보를 팔거나 넘기지 않습니다.</li>
 </ul>
+
+<h3 id="sdk">게임 안에서 정보를 보내는 외부 모듈(SDK)</h3>
+<div class="table"><table>
+<tr><th>받는 곳 (모듈)</th><th>보내는 정보</th><th>목적</th></tr>
+<tr><td>Google LLC (Google AdMob)</td><td>광고 ID(아이폰은 추적을 허용한 경우에만 IDFA), IP 주소(대략적인 위치), 앱 사용 기록, 기기 · 운영체제 종류, 오류 · 진단 정보</td><td>보상형 광고 표시와 성과 측정<br><a href="https://policies.google.com/technologies/ads">Google 광고 정책</a></td></tr>
+<tr><td>Google LLC (Firebase Analytics)</td><td>산책 시작 · 성공 · 실패 같은 익명 이용 통계, 결제한 상품 · 금액, 기기 · 운영체제 종류, 앱 버전, 국가, 설치별 무작위 번호</td><td>게임 개선<br><a href="https://firebase.google.com/support/privacy">Firebase 개인정보 보호</a></td></tr>
+<tr><td>Google LLC (Firebase Crashlytics)</td><td>오류(충돌) 내용, 기기 · 운영체제 종류, 앱 버전, 설치별 무작위 번호</td><td>오류 고치기<br><a href="https://firebase.google.com/support/privacy">Firebase 개인정보 보호</a></td></tr>
+<tr><td>Google LLC (Firebase Cloud Messaging)</td><td>푸시 알림 토큰, 앱 버전, 기기 · 운영체제 종류</td><td>이벤트 소식 푸시 (켠 이용자만)<br><a href="https://firebase.google.com/support/privacy">Firebase 개인정보 보호</a></td></tr>
+<tr><td>Google LLC (Google Play 게임즈 · Google Play 결제)</td><td>Play 게임즈 플레이어 ID, 구매 정보</td><td>로그인(기록 이어하기), 유료 상품 결제<br><a href="https://policies.google.com/privacy">Google 개인정보처리방침</a></td></tr>
+<tr><td>Apple Inc. (Apple로 로그인 · App Store 결제, 아이폰)</td><td>Apple 사용자 식별자, 이메일(가린 경우 대신 받는 주소), 구매 정보</td><td>로그인(기록 이어하기), 유료 상품 결제<br><a href="https://www.apple.com/kr/legal/privacy/">Apple 개인정보처리방침</a></td></tr>
+<tr><td>Unity Technologies (Unity IAP · Unity Gaming Services)</td><td>구매 · 거래 정보, 기기 · 앱 식별자, 기기 · 기술 정보, 대략적인 위치(국가)</td><td>인앱 결제 처리(거래 중복 방지), 매출 집계<br><a href="https://docs.unity.com/ko-kr/iap/privacy-and-consent/overview">Unity IAP 개인정보 보호</a></td></tr>
+<tr><td>Google LLC (연결 확인 clients3.google.com)</td><td>내용 없는 요청 (IP 주소, 접속 시각)</td><td>인터넷 연결 확인 (3번)</td></tr>
+</table></div>
 
 <h2 id="delete">5. 보관 기간과 지우기 (회원 탈퇴 · 데이터 삭제 요청)</h2>
 <ul>
